@@ -1,0 +1,6 @@
+[submodule "ultra"]
+	path = ultra
+	url = https://github.com/NikitaDmitryuk/ultra
+[submodule "ultra-client"]
+	path = ultra-client
+	url = https://github.com/NikitaDmitryuk/ultra-client
